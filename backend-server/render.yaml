@@ -1,0 +1,14 @@
+# Render Blueprint
+services:
+  - type: web
+    name: live-location-tracker
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    envVars:
+      - key: SUPABASE_URL
+        value: https://oxgaqyezybcfosndsilz.supabase.co
+      - key: SUPABASE_KEY
+        value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im94Z2FxeWV6eWJjZm9zbmRzaWx6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzAwOTkxNjcsImV4cCI6MjA4NTY3NTE2N30.Q0Ei1oVjckJktyiNHpgR45LxhZjcIhqa35S63zhX1Ug
+      - key: JWT_SECRET
+        value: live-location-tracker-secret-key-2024
