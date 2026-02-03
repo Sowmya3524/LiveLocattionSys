@@ -1,0 +1,238 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.livelocationtracker"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Location Permissions -->
+12    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+12-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:7:5-81
+13-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:7:22-78
+14    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+14-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:8:5-85
+14-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:8:22-82
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:9:5-67
+15-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:9:22-64
+16    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+16-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:10:5-79
+16-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:10:22-76
+17    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+17-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:11:5-77
+17-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:11:22-74
+18    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+18-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:12:5-86
+18-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:12:22-83
+19
+20    <uses-feature
+20-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:26:5-28:35
+21        android:glEsVersion="0x00020000"
+21-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:27:9-41
+22        android:required="true" />
+22-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:28:9-32
+23
+24    <queries>
+24-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:30:5-34:15
+25
+26        <!-- Needs to be explicitly declared on Android R+ -->
+27        <package android:name="com.google.android.apps.maps" />
+27-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:33:9-64
+27-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:33:18-61
+28    </queries>
+29
+30    <permission
+30-->[androidx.core:core:1.12.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\96a788d4b25d8546e5bf24497a2f7085\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+31        android:name="com.livelocationtracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.12.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\96a788d4b25d8546e5bf24497a2f7085\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.12.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\96a788d4b25d8546e5bf24497a2f7085\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.livelocationtracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- The application block. This file is now corrected. -->
+34-->[androidx.core:core:1.12.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\96a788d4b25d8546e5bf24497a2f7085\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.12.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\96a788d4b25d8546e5bf24497a2f7085\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+35    <application
+35-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:15:5-56:19
+36        android:allowBackup="true"
+36-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:16:9-35
+37        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+37-->[androidx.core:core:1.12.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\96a788d4b25d8546e5bf24497a2f7085\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+38        android:debuggable="true"
+39        android:extractNativeLibs="false"
+40        android:label="@string/app_name"
+40-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:17:9-41
+41        android:supportsRtl="true"
+41-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:18:9-35
+42        android:testOnly="true"
+43        android:theme="@style/Theme.LiveLocationTracker"
+43-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:19:9-57
+44        android:usesCleartextTraffic="true" >
+44-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:20:9-44
+45
+46        <!-- Google Maps API Key (placeholder) -->
+47        <meta-data
+47-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:24:9-26:56
+48            android:name="com.google.android.geo.API_KEY"
+48-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:25:13-58
+49            android:value="YOUR_GOOGLE_MAPS_API_KEY" />
+49-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:26:13-53
+50
+51        <activity
+51-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:28:9-30:40
+52            android:name="com.livelocationtracker.ui.LoginActivity"
+52-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:29:13-45
+53            android:exported="false" />
+53-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:30:13-37
+54        <activity
+54-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:32:9-39:20
+55            android:name="com.livelocationtracker.ui.SignUpActivity"
+55-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:33:13-46
+56            android:exported="true" >
+56-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:34:13-36
+57            <intent-filter>
+57-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:35:13-38:29
+58                <action android:name="android.intent.action.MAIN" />
+58-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:36:17-69
+58-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:36:25-66
+59
+60                <category android:name="android.intent.category.LAUNCHER" />
+60-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:37:17-77
+60-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:37:27-74
+61            </intent-filter>
+62        </activity>
+63        <activity
+63-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:41:9-43:40
+64            android:name="com.livelocationtracker.ui.LocationPermissionActivity"
+64-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:42:13-58
+65            android:exported="false" />
+65-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:43:13-37
+66        <activity
+66-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:45:9-47:40
+67            android:name="com.livelocationtracker.ui.MainTrackingActivity"
+67-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:46:13-52
+68            android:exported="false" />
+68-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:47:13-37
+69
+70        <!-- Location Tracking Service -->
+71        <service
+71-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:50:9-54:56
+72            android:name="com.livelocationtracker.service.LocationTrackingService"
+72-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:51:13-60
+73            android:enabled="true"
+73-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:52:13-35
+74            android:exported="false"
+74-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:53:13-37
+75            android:foregroundServiceType="location" />
+75-->C:\Raam Groups - Intern\Live location sys\android-app\app\src\main\AndroidManifest.xml:54:13-53
+76
+77        <!-- Needs to be explicitly declared on P+ -->
+78        <uses-library
+78-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:39:9-41:40
+79            android:name="org.apache.http.legacy"
+79-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:40:13-50
+80            android:required="false" />
+80-->[com.google.android.gms:play-services-maps:18.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\14a5a4806c180058d71457bd2e976587\transformed\jetified-play-services-maps-18.2.0\AndroidManifest.xml:41:13-37
+81
+82        <activity
+82-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\0d38885ae9b269b3636fbbcf293a9e23\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+83            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+83-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\0d38885ae9b269b3636fbbcf293a9e23\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+84            android:exported="false"
+84-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\0d38885ae9b269b3636fbbcf293a9e23\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+85            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+85-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\0d38885ae9b269b3636fbbcf293a9e23\transformed\jetified-play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+86
+87        <meta-data
+87-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\cd41fda0bf475c652149ec30aa6ca25a\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+88            android:name="com.google.android.gms.version"
+88-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\cd41fda0bf475c652149ec30aa6ca25a\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+89            android:value="@integer/google_play_services_version" />
+89-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\cd41fda0bf475c652149ec30aa6ca25a\transformed\jetified-play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+90
+91        <provider
+91-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\1f8e5a183a3e2df1df96caa05a2e41d1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+92            android:name="androidx.startup.InitializationProvider"
+92-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\1f8e5a183a3e2df1df96caa05a2e41d1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+93            android:authorities="com.livelocationtracker.androidx-startup"
+93-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\1f8e5a183a3e2df1df96caa05a2e41d1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+94            android:exported="false" >
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\1f8e5a183a3e2df1df96caa05a2e41d1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+95            <meta-data
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\1f8e5a183a3e2df1df96caa05a2e41d1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\1f8e5a183a3e2df1df96caa05a2e41d1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+97                android:value="androidx.startup" />
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\1f8e5a183a3e2df1df96caa05a2e41d1\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\be13794f31d64a82d436e3fda9566c3f\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+99-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\be13794f31d64a82d436e3fda9566c3f\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+100                android:value="androidx.startup" />
+100-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\be13794f31d64a82d436e3fda9566c3f\transformed\jetified-lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+101            <meta-data
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+102                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+103                android:value="androidx.startup" />
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+104        </provider>
+105
+106        <uses-library
+106-->[androidx.window:window:1.0.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\e0e3d7d2af12e3898f4867c7a4e30a6f\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+107            android:name="androidx.window.extensions"
+107-->[androidx.window:window:1.0.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\e0e3d7d2af12e3898f4867c7a4e30a6f\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+108            android:required="false" />
+108-->[androidx.window:window:1.0.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\e0e3d7d2af12e3898f4867c7a4e30a6f\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+109        <uses-library
+109-->[androidx.window:window:1.0.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\e0e3d7d2af12e3898f4867c7a4e30a6f\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+110            android:name="androidx.window.sidecar"
+110-->[androidx.window:window:1.0.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\e0e3d7d2af12e3898f4867c7a4e30a6f\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+111            android:required="false" />
+111-->[androidx.window:window:1.0.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\e0e3d7d2af12e3898f4867c7a4e30a6f\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+112
+113        <receiver
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+114            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+115            android:directBootAware="false"
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+116            android:enabled="true"
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+117            android:exported="true"
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+118            android:permission="android.permission.DUMP" >
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+119            <intent-filter>
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+120                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+121            </intent-filter>
+122            <intent-filter>
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+123                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+124            </intent-filter>
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+126                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+129                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\chenn\.gradle\caches\9.0-milestone-1\transforms\66e629ec963cf0ee525b66cff38c5c1c\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+130            </intent-filter>
+131        </receiver>
+132    </application>
+133
+134</manifest>

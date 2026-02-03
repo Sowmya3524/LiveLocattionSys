@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_location
+drawable ic_stop
+id btnGrantPermission
+id btnLogin
+id btnLogout
+id btnSignUp
+id btnSkip
+id btnStopTracking
+id etConfirmPassword
+id etEmail
+id etPassword
+id map
+id progressBar
+id tvCurrentLocation
+id tvLogin
+id tvPathPoints
+id tvSignUp
+layout activity_location_permission
+layout activity_login
+layout activity_main_tracking
+layout activity_signup
+string app_name
+style Theme.LiveLocationTracker

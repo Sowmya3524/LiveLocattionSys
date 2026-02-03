@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-merged_res-4:\\drawable_ic_stop.xml.flat",
+        "source": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-main-6:\\drawable\\ic_stop.xml"
+    },
+    {
+        "merged": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-merged_res-4:\\layout_activity_signup.xml.flat",
+        "source": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-main-6:\\layout\\activity_signup.xml"
+    },
+    {
+        "merged": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-merged_res-4:\\layout_activity_main_tracking.xml.flat",
+        "source": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-main-6:\\layout\\activity_main_tracking.xml"
+    },
+    {
+        "merged": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-merged_res-4:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-main-6:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "com.livelocationtracker.app-merged_res-4:/layout_activity_location_permission.xml.flat",
+        "source": "com.livelocationtracker.app-main-6:/layout/activity_location_permission.xml"
+    },
+    {
+        "merged": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-merged_res-4:\\layout_activity_location_permission.xml.flat",
+        "source": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-main-6:\\layout\\activity_location_permission.xml"
+    },
+    {
+        "merged": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-merged_res-4:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\chenn\\.gradle\\daemon\\9.0-milestone-1\\com.livelocationtracker.app-main-6:\\layout\\activity_login.xml"
+    }
+]
